@@ -1,3 +1,5 @@
+import './App.css';
+import Board from './Componenets/board';
 import logo from './logo.svg';
 import './App.css';
 
